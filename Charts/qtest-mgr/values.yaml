@@ -55,8 +55,8 @@ image:
   repository: public.ecr.aws/tricentis-qtest/public-qtestmgr
   liquibase: public.ecr.aws/tricentis-qtest/public-qtestmgr-liquibase
   pullPolicy: IfNotPresent
-  tag: "2026.8.2"
-  liquibasetag: "2026.8.2"
+  tag: "2026.8.5"
+  liquibasetag: "2026.8.5"
   liquibasepullpolicy: IfNotPresent
 imageCredentials:
   enabled: false
