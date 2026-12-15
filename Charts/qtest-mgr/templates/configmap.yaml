@@ -113,6 +113,9 @@ data:
   security.csrf.source.trust.pattern: "{{ .Values.qTestManager.security.csrf.source.trust.pattern }}"
   cors.allowed.all: "{{ .Values.qTestManager.cors.allowed.all }}"
   manager.test.configuration: "{{ .Values.qTestManager.featureFlagOpOverrides.managerTestConfiguration.enabled }}"
+  {{- range $flag, $enabled := .Values.qTestManager.featureFlagOpOverrides.flags }}
+  {{ $flag | replace "-" "." }}: {{ $enabled | quote }}
+  {{- end }}
   {{ else }}
   kong.api.url: "{{ .Values.qTestManager.kong.api.url }}"
   redis.host: "{{ .Values.qTestManager.redis.host }}"
