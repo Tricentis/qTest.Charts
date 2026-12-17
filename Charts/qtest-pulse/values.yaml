@@ -8,7 +8,7 @@ secrets:
 image:
   repository: public.ecr.aws/tricentis-qtest/public-pulse
   pullPolicy: IfNotPresent
-  tag: "2026.8.5"
+  tag: "2026.12.0"
 imageCredentials:
   enabled: false
   # name: ""
