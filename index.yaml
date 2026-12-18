@@ -2,6 +2,27 @@ apiVersion: v1
 entries:
   qtest-insights:
   - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-18T08:57:02.174479979Z"
+    dependencies:
+    - condition: reloader.enabled
+      name: reloader
+      repository: https://stakater.github.io/stakater-charts
+      version: '*'
+    description: A Helm chart for qTest Insights
+    digest: 16c304c45cce0abaf3fdbf8084a560931eb0b681d3cbd3d13d85cab6c3d35d31
+    home: https://github.com/Tricentis-qTest/qtest-chart.git
+    icon: https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_c2d6524c36c94138504f7a18bf179d76/tricentis-qtest.png
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: Tricentis support
+      url: https://support-hub.tricentis.com/open
+    name: qtest-insights
+    type: application
+    urls:
+    - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-insights-1.8.20/qtest-insights-1.8.20.tgz
+    version: 1.8.20
+  - apiVersion: v2
     appVersion: 2026.8.5
     created: "2026-11-24T12:46:11.709560549Z"
     dependencies:
@@ -2144,6 +2165,22 @@ entries:
     version: 0.1.0
   qtest-insights-i-etl:
   - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-18T08:57:02.413294005Z"
+    description: A Helm chart for qTest Insights I-ETL
+    digest: 294a4e19e94e27f1dd733d09f56c71da6de8571699758a6b95bd992b1a61a4b4
+    home: https://github.com/Tricentis-qTest/qtest-chart.git
+    icon: https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_c2d6524c36c94138504f7a18bf179d76/tricentis-qtest.png
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: Tricentis support
+      url: https://support-hub.tricentis.com/open
+    name: qtest-insights-i-etl
+    type: application
+    urls:
+    - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-insights-i-etl-0.2.16/qtest-insights-i-etl-0.2.16.tgz
+    version: 0.2.16
+  - apiVersion: v2
     appVersion: 2026.8.5
     created: "2026-11-24T12:46:11.919556654Z"
     description: A Helm chart for qTest Insights I-ETL
@@ -2400,6 +2437,26 @@ entries:
     - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-insights-i-etl-0.1.0/qtest-insights-i-etl-0.1.0.tgz
     version: 0.1.0
   qtest-launch:
+  - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-18T08:57:02.687845858Z"
+    dependencies:
+    - condition: reloader.enabled
+      name: reloader
+      repository: https://stakater.github.io/stakater-charts
+      version: '*'
+    description: A Helm chart for Kubernetes cluster of qtest-launch
+    digest: 3a0b44a082b43e38c1048972c47614f82ac922642c9be51fb0d28008647c3c3b
+    home: https://github.com/Tricentis-qTest/qtest-chart.git
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: Tricentis support
+      url: https://support-hub.tricentis.com/open
+    name: qtest-launch
+    type: application
+    urls:
+    - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-launch-1.6.14/qtest-launch-1.6.14.tgz
+    version: 1.6.14
   - apiVersion: v2
     appVersion: 2026.8.5
     created: "2026-11-24T12:46:12.232111618Z"
@@ -3211,6 +3268,63 @@ entries:
     - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-launch-0.1.0/qtest-launch-0.1.0.tgz
     version: 0.1.0
   qtest-mgr:
+  - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-18T08:57:02.968588355Z"
+    dependencies:
+    - condition: qtest-launch.enabled
+      name: qtest-launch
+      repository: https://tricentis.github.io/qTest.Charts
+      version: '*'
+    - condition: qtest-insights.enabled
+      name: qtest-insights
+      repository: https://tricentis.github.io/qTest.Charts
+      version: '*'
+    - condition: qtest-insights-i-etl.enabled
+      name: qtest-insights-i-etl
+      repository: https://tricentis.github.io/qTest.Charts
+      version: '*'
+    - condition: qtest-parameters.enabled
+      name: qtest-parameters
+      repository: https://tricentis.github.io/qTest.Charts
+      version: '*'
+    - condition: qtest-pulse.enabled
+      name: qtest-pulse
+      repository: https://tricentis.github.io/qTest.Charts
+      version: '*'
+    - condition: qtest-scenario.enabled
+      name: qtest-scenario
+      repository: https://tricentis.github.io/qTest.Charts
+      version: '*'
+    - condition: qtest-session.enabled
+      name: qtest-session
+      repository: https://tricentis.github.io/qTest.Charts
+      version: '*'
+    - condition: reloader.enabled
+      name: reloader
+      repository: https://stakater.github.io/stakater-charts
+      version: '*'
+    description: A Helm chart for qTest Manager
+    digest: f2cddf14b4391d21f836b45c6ba5ba79ffef5cb4c1ec21461d1a03ce6a4cf50f
+    home: https://github.com/Tricentis-qTest/qtest-chart.git
+    icon: https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_c2d6524c36c94138504f7a18bf179d76/tricentis-qtest.png
+    keywords:
+    - qtest-launch
+    - qtest-insights
+    - qtest-insights-i-etl
+    - qtest-parameters
+    - qtest-pulse
+    - qtest-scenario
+    - qtest-session
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: Tricentis support
+      url: https://support-hub.tricentis.com/open
+    name: qtest-mgr
+    type: application
+    urls:
+    - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-mgr-1.14.1/qtest-mgr-1.14.1.tgz
+    version: 1.14.1
   - apiVersion: v2
     appVersion: 2026.8.5
     created: "2026-11-24T12:46:12.4467265Z"
@@ -9639,6 +9753,26 @@ entries:
     version: 0.1.0
   qtest-parameters:
   - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-18T08:57:03.226021843Z"
+    dependencies:
+    - condition: reloader.enabled
+      name: reloader
+      repository: https://stakater.github.io/stakater-charts
+      version: '*'
+    description: A Helm chart for Kubernetes cluster of qtest-parameters
+    digest: 1e8ebc13362ff645dfdf8e656b3cf7b68e20f21810798c8305454cf2d80f4b2a
+    home: https://github.com/Tricentis-qTest/qtest-chart.git
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: Tricentis support
+      url: https://support-hub.tricentis.com/open
+    name: qtest-parameters
+    type: application
+    urls:
+    - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-parameters-1.6.14/qtest-parameters-1.6.14.tgz
+    version: 1.6.14
+  - apiVersion: v2
     appVersion: 2026.8.5
     created: "2026-11-24T12:46:12.753615314Z"
     dependencies:
@@ -10474,6 +10608,26 @@ entries:
     version: 0.1.0
   qtest-pulse:
   - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-18T08:57:03.489768724Z"
+    dependencies:
+    - condition: reloader.enabled
+      name: reloader
+      repository: https://stakater.github.io/stakater-charts
+      version: '*'
+    description: A Helm chart for Kubernetes cluster of qtest-pulse
+    digest: 7a44c92c3dcbc5018b52c24fbfae629dca3cb0762708d03520c71b95de495ac3
+    home: https://github.com/Tricentis-qTest/qtest-chart.git
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: Tricentis support
+      url: https://support-hub.tricentis.com/open
+    name: qtest-pulse
+    type: application
+    urls:
+    - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-pulse-1.7.12/qtest-pulse-1.7.12.tgz
+    version: 1.7.12
+  - apiVersion: v2
     appVersion: 2026.8.5
     created: "2026-11-24T12:46:12.961885685Z"
     dependencies:
@@ -11258,6 +11412,27 @@ entries:
     - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-pulse-0.1.0/qtest-pulse-0.1.0.tgz
     version: 0.1.0
   qtest-scenario:
+  - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-18T08:57:03.745912525Z"
+    dependencies:
+    - condition: reloader.enabled
+      name: reloader
+      repository: https://stakater.github.io/stakater-charts
+      version: '*'
+    description: A Helm chart for Kubernetes cluster of qtest-scenario
+    digest: 2dd2b4f5279994a3f2b97f22c3bf9cf8260b63ff23d12be85e19afddfe5cb7a2
+    home: https://github.com/Tricentis-qTest/qtest-chart.git
+    icon: https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_c2d6524c36c94138504f7a18bf179d76/tricentis-qtest.png
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: Tricentis support
+      url: https://support-hub.tricentis.com/open
+    name: qtest-scenario
+    type: application
+    urls:
+    - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-scenario-1.7.11/qtest-scenario-1.7.11.tgz
+    version: 1.7.11
   - apiVersion: v2
     appVersion: 2026.8.5
     created: "2026-11-24T12:46:13.252329869Z"
@@ -12202,6 +12377,26 @@ entries:
     - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-scenario-0.1.0/qtest-scenario-0.1.0.tgz
     version: 0.1.0
   qtest-session:
+  - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-18T08:57:04.01724697Z"
+    dependencies:
+    - condition: reloader.enabled
+      name: reloader
+      repository: https://stakater.github.io/stakater-charts
+      version: '*'
+    description: A Helm chart for Kubernetes cluster of qtest-session
+    digest: 2c420c15eff8ec536d76f6cd1a8c36dc7a36ead53c09096101bd1c9b6b8576aa
+    home: https://github.com/Tricentis-qTest/qtest-chart.git
+    kubeVersion: '>=1.24.0-0'
+    maintainers:
+    - name: Tricentis support
+      url: https://support-hub.tricentis.com/open
+    name: qtest-session
+    type: application
+    urls:
+    - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-session-1.9.15/qtest-session-1.9.15.tgz
+    version: 1.9.15
   - apiVersion: v2
     appVersion: 2026.8.5
     created: "2026-11-24T12:46:13.536808802Z"
@@ -13198,4 +13393,4 @@ entries:
     urls:
     - https://github.com/Tricentis/qTest.Charts/releases/download/qtest-session-0.1.0/qtest-session-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-24T12:46:13.537954825Z"
+generated: "2026-12-18T08:57:04.018244249Z"
